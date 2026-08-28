@@ -1,0 +1,6 @@
+{
+  "name": "EventSphere - Event Booking Platform",
+  "description": "A modern Google & Apple styled event booking platform featuring live event discovery, ticket reservations, interactive schedule & venue details, digital boarding passes with QR codes, and an organizer dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
